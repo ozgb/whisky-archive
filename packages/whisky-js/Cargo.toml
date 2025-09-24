@@ -31,7 +31,7 @@ uplc = "=1.1.9"
 wasm-bindgen = { version = "0.2.100", features = ["serde-serialize"] }
 rand_os = { version = "0.1", features = ["wasm-bindgen"] }
 js-sys = "0.3.61"
-wasm-bindgen-futures = "=0.4.34"
+wasm-bindgen-futures = "0.4.34"
 
 [profile.release]
 # Tell `rustc` to optimize for small code size.
